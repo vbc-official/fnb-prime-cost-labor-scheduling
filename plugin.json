@@ -1,0 +1,17 @@
+{
+  "name": "fnb-prime-cost-labor-scheduling",
+  "displayName": "Kiểm soát Prime Cost (COGS + Nhân sự) và xếp ca linh hoạt theo giờ cao điểm",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-prime-cost-labor-scheduling",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm soát Prime Cost (COGS + Nhân sự) và xếp ca linh hoạt theo giờ cao điểm - hệ thống đo lường và kiểm soát chỉ số Prime Cost | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-prime-cost-labor-scheduling cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-prime-cost-labor-scheduling"
+  ]
+}
